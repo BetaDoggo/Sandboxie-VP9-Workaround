@@ -1,0 +1,14 @@
+# build artifacts / temp
+*.o
+*.obj
+Debug/
+Release/
+# local test outputs
+*.log
+vp9local_debug.txt
+# do NOT redistribute Microsoft's binary
+msvp9dec_store.dll
+# editor / os
+.vscode/
+.idea/
+Thumbs.db
